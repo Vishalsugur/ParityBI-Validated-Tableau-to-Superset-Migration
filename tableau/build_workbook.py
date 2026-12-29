@@ -17,7 +17,7 @@ The calculated fields below are the 'legacy logic' that pipeline/validation.py
 re-implements in pandas - keep the two in sync.
 """
 
-from __future__ import annotations
+from __future__ import annotations 
 
 import csv
 import zipfile
