@@ -1,6 +1,6 @@
 """Central settings. Everything can be overridden with environment variables."""
 
-from __future__ import annotations
+from __future__ import annotations 
 
 import os
 from pathlib import Path
